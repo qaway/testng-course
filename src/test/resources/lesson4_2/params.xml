@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="First test suite">
+    <parameter name="first-param-name" value="first-param-value"/>
+
+    <test name="Params tests">
+        <parameter name="second-param-name" value="5"/>
+        <classes>
+            <class name="ru.qaway.testng.lesson4_2.ParamsTest"/>
+        </classes>
+    </test>
+</suite>

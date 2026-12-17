@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="First test suite">
+    <test name="LifeCycle first test">
+        <classes>
+            <class name="ru.qaway.testng.lesson5_4.LifeCycleFirst"/>
+        </classes>
+    </test>
+    <test name="LifeCycle second test">
+        <classes>
+            <class name="ru.qaway.testng.lesson5_4.LifeCycleSecond"/>
+        </classes>
+    </test>
+</suite>

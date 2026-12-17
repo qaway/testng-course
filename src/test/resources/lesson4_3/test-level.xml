@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="First test suite">
+    <test name="Smoke tests">
+        <parameter name="browser" value="firefox"/>
+        <parameter name="users" value="5"/>
+
+        <classes>
+            <class name="ru.qaway.testng.lesson4_3.ParametersTest"/>
+        </classes>
+    </test>
+</suite>

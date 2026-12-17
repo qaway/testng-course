@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Twice">
+    <test name="T1">
+        <classes>
+            <class name="ru.qaway.testng.lesson5_2.CountTest"/>
+        </classes>
+    </test>
+    <test name="T2">
+        <classes>
+            <class name="ru.qaway.testng.lesson5_2.CountTest"/>
+        </classes>
+    </test>
+</suite>

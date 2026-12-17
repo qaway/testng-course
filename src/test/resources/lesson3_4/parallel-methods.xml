@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Parallel demo" parallel="methods" thread-count="2">
+    <test name="Parallel demo">
+        <classes>
+            <class name="ru.qaway.testng.lesson3_4.ParallelTest"/>
+            <class name="ru.qaway.testng.lesson3_4.ParallelSecondTest"/>
+        </classes>
+    </test>
+</suite>

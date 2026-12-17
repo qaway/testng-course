@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!--
+    Все тесты курса, которые должны проходить.
+    Пакеты faildemo (специально падающие примеры) и traps (ловушки) сюда не входят:
+    запускайте их отдельно, по одному классу.
+-->
+<suite name="TestNG course">
+    <parameter name="browser" value="firefox"/>
+    <parameter name="users" value="5"/>
+    <parameter name="first-param-name" value="first-param-value"/>
+    <parameter name="second-param-name" value="5"/>
+
+    <test name="All lessons">
+        <packages>
+            <package name="ru.qaway.testng.lesson1_2"/>
+            <package name="ru.qaway.testng.lesson1_3"/>
+            <package name="ru.qaway.testng.lesson1_4"/>
+            <package name="ru.qaway.testng.lesson2_2"/>
+            <package name="ru.qaway.testng.lesson2_3"/>
+            <package name="ru.qaway.testng.lesson3_3"/>
+            <package name="ru.qaway.testng.lesson3_4"/>
+            <package name="ru.qaway.testng.lesson4_2"/>
+            <package name="ru.qaway.testng.lesson4_3"/>
+            <package name="ru.qaway.testng.lesson4_4"/>
+            <package name="ru.qaway.testng.lesson4_5"/>
+            <package name="ru.qaway.testng.lesson5_2"/>
+            <package name="ru.qaway.testng.lesson5_3"/>
+            <package name="ru.qaway.testng.lesson5_4"/>
+            <package name="ru.qaway.testng.lesson5_5"/>
+            <package name="ru.qaway.testng.lesson6_1"/>
+            <package name="ru.qaway.testng.lesson6_2"/>
+            <package name="ru.qaway.testng.lesson6_3"/>
+            <package name="ru.qaway.testng.lesson6_4"/>
+            <package name="ru.qaway.testng.lesson6_5"/>
+            <package name="ru.qaway.testng.lesson6_6"/>
+            <package name="ru.qaway.testng.lesson7_2"/>
+            <package name="ru.qaway.testng.lesson7_3"/>
+            <package name="ru.qaway.testng.lesson7_4"/>
+        </packages>
+    </test>
+</suite>

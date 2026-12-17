@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Groups suite">
+    <test name="Smoke and regression without slow">
+        <groups>
+            <run>
+                <include name="smoke"/>
+                <include name="regression"/>
+                <exclude name="slow"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="ru.qaway.testng.lesson3_3.GroupsTest"/>
+        </classes>
+    </test>
+</suite>

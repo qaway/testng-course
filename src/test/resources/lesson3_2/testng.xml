@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="First test suite">
+    <test name="Triangle tests">
+        <classes>
+            <class name="ru.qaway.testng.lesson1_4.TriangleTest"/>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Methods suite">
+    <test name="Triangle methods">
+        <classes>
+            <class name="ru.qaway.testng.lesson3_3.TriangleTest">
+                <methods>
+                    <include name="testTriangle"/>
+                    <include name="testNotTriangle"/>
+                </methods>
+            </class>
+            <class name="ru.qaway.testng.lesson3_3.AnotherOneTriangleTest">
+                <methods>
+                    <exclude name="testNotTriangle"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

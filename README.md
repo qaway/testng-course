@@ -30,6 +30,7 @@ mvn test -Dsurefire.suiteXmlFiles=src/test/resources/lesson3_3/3-two-tests.xml
 ## Как устроен проект
 
 - `src/main/java/ru/qaway/testng/Triangle.java` - тестируемое приложение.
+- `src/main/java/ru/qaway/testng/User.java`, `UserRepository.java` - справочник пользователей для урока 6.3 (assertNull и assertNotNull).
 - `src/test/java/ru/qaway/testng/lessonX_Y` - код урока X.Y. Если класс в уроке меняется по шагам,
   каждый шаг лежит в отдельном классе: `Step1...`, `Step2...`, а итоговый вариант называется так же, как в уроке.
 - `.../lessonX_Y/faildemo` - примеры, которые падают специально, чтобы показать сообщение об ошибке.

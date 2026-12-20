@@ -2,35 +2,46 @@ package ru.qaway.testng.lesson6_3;
 
 import org.testng.Assert;
 import org.testng.annotations.Test;
-import ru.qaway.testng.Triangle;
+import ru.qaway.testng.User;
+import ru.qaway.testng.UserRepository;
 
 public class AssertsDemoTest {
 
-    @Test(description = "assertNull demo")
-    public void testAssertNull() {
-        String sides = "a a a";
-        String actual = null;
-        try {
-            actual = Triangle.isTriangle(sides);
-        } catch (IllegalArgumentException e) {
-            // учебный приём: правильные способы проверки исключений - в разделе 7
-        }
-
-        Assert.assertNull(actual,
-                String.format("Triangle with sides '%s' wasn't initialized", sides));
-    }
-
     @Test(description = "assertNotNull demo")
     public void testAssertNotNull() {
-        String sides = "4 4 4";
-        String actual = null;
-        try {
-            actual = Triangle.isTriangle(sides);
-        } catch (IllegalArgumentException e) {
-            // учебный приём
-        }
+        String email = "ivan@example.com";
 
-        Assert.assertNotNull(actual,
-                String.format("Triangle with sides '%s' was initialized", sides));
+        User user = UserRepository.findByEmail(email);
+
+        Assert.assertNotNull(user, String.format("User '%s' not found", email));
+    }
+
+    @Test(description = "assertNull demo")
+    public void testAssertNull() {
+        String email = "nobody@example.com";
+
+        User user = UserRepository.findByEmail(email);
+
+        Assert.assertNull(user, String.format("User '%s' should not exist", email));
+    }
+
+    @Test(description = "Optional phone is empty")
+    public void testPhoneIsEmpty() {
+        String email = "anna@example.com";
+
+        User user = UserRepository.findByEmail(email);
+
+        Assert.assertNotNull(user, String.format("User '%s' not found", email));
+        Assert.assertNull(user.getPhone(), "Anna didn't set a phone");
+    }
+
+    @Test(description = "Check user before using it")
+    public void testUserName() {
+        String email = "ivan@example.com";
+
+        User user = UserRepository.findByEmail(email);
+
+        Assert.assertNotNull(user, String.format("User '%s' not found", email));
+        Assert.assertEquals(user.getName(), "Ivan");
     }
 }

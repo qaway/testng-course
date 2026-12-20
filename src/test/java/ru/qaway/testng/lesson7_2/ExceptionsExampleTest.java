@@ -2,9 +2,13 @@ package ru.qaway.testng.lesson7_2;
 
 import java.io.IOException;
 import java.nio.file.AccessDeniedException;
+import org.testng.Assert;
 import org.testng.annotations.Test;
+import ru.qaway.testng.Triangle;
 
-public class ExpectedExceptionsTest {
+public class ExceptionsExampleTest {
+
+    // ---------- Шаг 1: атрибуты expectedExceptions и expectedExceptionsMessageRegExp ----------
 
     @Test(expectedExceptions = IOException.class)
     public void checkExpectedException() throws IOException {
@@ -30,5 +34,25 @@ public class ExpectedExceptionsTest {
     @Test(expectedExceptions = RuntimeException.class)
     public void subclassAccepted() {
         throw new IllegalArgumentException("sub");
+    }
+
+    // ---------- Шаг 2: Assert.assertThrows() и Assert.expectThrows() ----------
+
+    @Test
+    public void checkThrowedException() {
+        Assert.assertThrows(() -> { throw new IOException(); });
+    }
+
+    @Test
+    public void checkThrowedExpectedException() {
+        Assert.assertThrows(IOException.class, () -> { throw new IOException(); });
+    }
+
+    @Test
+    public void checkZeroSideMessage() {
+        IllegalArgumentException e = Assert.expectThrows(IllegalArgumentException.class,
+                () -> Triangle.isTriangle("0 5 6"));
+
+        Assert.assertEquals(e.getMessage(), "0 - side of the triangle must be positive.");
     }
 }

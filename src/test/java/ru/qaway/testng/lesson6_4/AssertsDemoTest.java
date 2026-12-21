@@ -10,7 +10,7 @@ public class AssertsDemoTest {
         String actual = new String("123");
         String expected = actual;
 
-        Assert.assertSame(actual, expected, "Actual and expected is the same object");
+        Assert.assertSame(actual, expected, "Actual and expected should be the same object");
     }
 
     @Test(description = "assertNotSame demo")
@@ -18,7 +18,7 @@ public class AssertsDemoTest {
         String actual = new String("123");
         String expected = new String("123");
 
-        Assert.assertNotSame(actual, expected, "Actual and expected is not the same object");
+        Assert.assertNotSame(actual, expected, "Actual and expected should not be the same object");
     }
 
     @Test(description = "string literals are the same object")

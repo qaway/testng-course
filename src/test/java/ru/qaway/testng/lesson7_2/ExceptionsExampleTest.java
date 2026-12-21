@@ -39,12 +39,12 @@ public class ExceptionsExampleTest {
     // ---------- Шаг 2: Assert.assertThrows() и Assert.expectThrows() ----------
 
     @Test
-    public void checkThrowedException() {
+    public void checkThrownException() {
         Assert.assertThrows(() -> { throw new IOException(); });
     }
 
     @Test
-    public void checkThrowedExpectedException() {
+    public void checkThrownExpectedException() {
         Assert.assertThrows(IOException.class, () -> { throw new IOException(); });
     }
 

@@ -5,13 +5,13 @@ import org.testng.annotations.Test;
 
 public class AssertsFailDemoTest {
 
-    // java.lang.AssertionError: Actual and expected is the same object expected [123] but found [123]
+    // java.lang.AssertionError: Actual and expected should be the same object expected [123] but found [123]
     @Test(description = "assertSame demo")
     public void testAssertSame() {
         String actual = new String("123");
         String expected = new String("123");
 
-        Assert.assertSame(actual, expected, "Actual and expected is the same object");
+        Assert.assertSame(actual, expected, "Actual and expected should be the same object");
     }
 
     // java.lang.AssertionError: expected not same [123] but found [123]
